@@ -1,0 +1,1 @@
+Set-Location -LiteralPath "e:/Cykikkdata/Cykikk[Projects,miscellaneous]/External Projects (WebDev , Software , Apps , Games ,etc)/Counterstrike/tactical-edge"
